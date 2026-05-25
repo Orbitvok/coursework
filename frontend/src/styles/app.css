@@ -1,0 +1,60 @@
+body {
+  background-color: #f4f6fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+}
+
+.brand-logo {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.car-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+}
+
+.car-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.car-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.page-wrapper {
+  min-height: calc(100vh - 56px);
+  padding: 24px 0;
+}
+
+.empty-state {
+  padding: 64px 24px;
+  text-align: center;
+  color: #777;
+}
+
+.status-badge {
+  font-size: 0.85em;
+  letter-spacing: 0.3px;
+}
+
+.stat-card {
+  border-left: 4px solid #0d6efd;
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.stat-card .stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.stat-card .stat-label {
+  font-size: 0.85rem;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

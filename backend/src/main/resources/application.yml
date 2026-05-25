@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: car-rental-backend
+
+  datasource:
+    url: jdbc:mariadb://localhost:3306/carrental_app?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8
+    username: root
+    password:
+    driver-class-name: org.mariadb.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MariaDBDialect
+        format_sql: true
+    show-sql: false
+    open-in-view: false
+    defer-datasource-initialization: true
+
+  sql:
+    init:
+      mode: never
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: Europe/Moscow
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+app:
+  jwt:
+    secret: ZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRzZmRz
+    expiration-ms: 86400000
+  upload:
+    cars-dir: ./uploads/cars
+
+logging:
+  level:
+    root: INFO
+    com.carrental: DEBUG
+    org.hibernate.SQL: WARN
